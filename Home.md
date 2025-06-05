@@ -1,1 +1,1 @@
-Hi! You've reached the index page of my personal infrastructure library.
+Hi! You've reached the index page of the documentation for my personal infrastructure library.
