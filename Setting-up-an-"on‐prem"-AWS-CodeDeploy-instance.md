@@ -1,4 +1,4 @@
-"On-prem" is in quotes because I used a free Oracle Cloud instance for this. This assumes 
+"On-prem" is in quotes because I used a free Oracle Cloud instance for this. This assumes you're not running all of this on a virtualization platform such as Proxmox, but at some point I might want to add support for this.
 
 Also see: [Amazon's CodeDeploy user guide](https://docs.aws.amazon.com/codedeploy/latest/userguide/register-on-premises-instance-iam-session-arn.html).
 
