@@ -79,7 +79,7 @@ None of these are real credentials, I randomly generated a hex string for demons
 }
 ```
 
-11. Add this to `crontab -e` as well: `
+11. Add this to `crontab -e` as well: 
 ```sh
 docker system prune --force --filter "until=24h"
 ```
